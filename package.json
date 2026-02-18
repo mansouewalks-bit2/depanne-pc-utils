@@ -1,0 +1,11 @@
+{
+  "name": "depanne-pc-utils",
+  "version": "1.0.0",
+  "description": "PC diagnostic and troubleshooting utilities for Node.js. Guides at https://www.depanne-pc.com",
+  "main": "index.js",
+  "scripts": { "test": "node test.js" },
+  "keywords": ["pc", "diagnostic", "troubleshoot", "system-info", "health-check", "depanne-pc"],
+  "author": "depanne-pc.com",
+  "license": "MIT",
+  "homepage": "https://www.depanne-pc.com"
+}
